@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webinar Form Proto</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div id="app">
+        <form id="webinar-form" action="" method="post">
+            <fieldset id="q1">
+                <legend>Choose Your Session</legend>
+                <div id="date-buttons">
+                    <input type="radio" id="date1" name="q1" value="2026-04-07" class="date-button">
+                    <label for="date1" class="date-tile">
+                        <span class="day">1. Tuesday</span>
+                        <span class="date">April 7, 2026</span>
+                        <span class="time">10:00 AM PT /</span>
+                        <span class="time">11:00 AM ET</span>
+                    </label>
+
+                    <input type="radio" id="date2" name="q1" value="2026-04-14" class="date-button">
+                    <label for="date2" class="date-tile">
+                        <span class="day">2. Tuesday</span>
+                        <span class="date">April 14, 2026</span>
+                        <span class="time">10:00 AM PT /</span>
+                        <span class="time">11:00 AM ET</span>
+                    </label>
+
+                    <input type="radio" id="date3" name="q1" value="2026-04-21" class="date-button">
+                    <label for="date3" class="date-tile">
+                        <span class="day">3. Tuesday</span>
+                        <span class="date">April 21, 2026</span>
+                        <span class="time">10:00 AM PT /</span>
+                        <span class="time">11:00 AM ET</span>
+                    </label>
+                </div>
+            </fieldset>
+
+            <label for="q2">First Name</label>
+            <input id="q2" type="text" name="q2">
+
+            <label for="q3">Last Name</label>
+            <input id="q3" type="text" name="q3">
+
+            <div>
+                <label for="q4">Your Role</label>
+                <select id="q4" name="q4">
+                    <option value="" selected disabled>Select</option>
+                    <option value="1">Chief Revenue Officer</option>
+                    <option value="2">VP of Sales</option>
+                    <option value="3">Sales Director / Manager</option>
+                    <option value="4">Revenue / Sales Operations</option>
+                    <option value="5">Executive Leadership (CEO / COO / President)</option>
+                    <option value="6">Other</option>
+                </select>
+            </div>
+
+            <label for="q5">Company Email</label>
+            <input id="q5" type="email" name="q5">
+            <p id="email-error" class="note">
+                <span>This session is designed for sales leaders.</span>
+                <span>Please use your business email address to register.</span>
+            </p>
+
+            <label for="q6">Company Name</label>
+            <input id="q6" type="text" name="q6">
+
+            <div>
+                <p id="forecast-primer" class="note">How reliable is your sales forecast today?</p>
+                <label for="q7">Forecast Confidence</label>
+                <select id="q7" name="q7">
+                    <option value="" selected disabled>Select</option>
+                    <option value="1">🟢 Rock solid — we trust what we see</option>
+                    <option value="2">🟡 Mostly reliable — with some manual reality checks</option>
+                    <option value="3">🟠 It depends on the week</option>
+                    <option value="4">🔴 We still gut-check everything</option>
+                </select>
+            </div>
+
+            <p class="note">
+                <span>Live on Teams</span>
+                <span>Recording automatically sent to everyone who registers</span>
+            </p>
+
+            <button type="submit" id="submit-btn">Yes, Save My Spot — It's Free </button>
+            
+            <p id="success-message" style="display: none;" class="note">
+                <span>Registration Complete</span>
+                <span>Check your email for the session link.</span>
+            </p>
+        </form>
+
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
